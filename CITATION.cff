@@ -1,0 +1,26 @@
+writeLines(
+  text = c(
+    "cff-version: 1.2.0",
+    "message: \"If you use this software, please cite it as below.\"",
+    "authors:",
+    "  - family-names: Adu Bonsu",
+    "    given-names: Enock",
+    "    affiliation: University of Arizona, Mel and Enid Zuckerman College of Public Health",
+    "    email: enocka@arizona.edu",
+    "title: \"Three-Tier Intelligence Framework for Participatory Surveillance\"",
+    paste0("date-released: ", Sys.Date()),
+    "url: \"https://github.com/Enockadubonsu/gfv-activate\"",
+    "license: MIT",
+    "keywords:",
+    "  - epidemiology",
+    "  - surveillance",
+    "  - participatory-surveillance",
+    "  - influenza",
+    "  - public-health",
+    "  - shiny-dashboard",
+    "  - r-programming",
+    "  - data-visualization",
+    "  - biostatistics"
+  ),
+  con = here::here("CITATION.cff")
+)

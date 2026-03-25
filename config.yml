@@ -1,0 +1,30 @@
+default:
+
+  project:
+    name: "GFV Activate"
+    version: "1.0.0"
+    start_date: "2025-03-01"
+
+  data:
+    source: "GFV Database"
+    update_frequency: "weekly"
+    baseline_years: 2
+
+  paths:
+    raw_data: "data/raw/"
+    processed_data: "data/processed/"
+    outputs: "outputs/"
+
+  analysis:
+    confidence_level: 0.95
+    anomaly_threshold: 2
+    forecast_horizon: 4
+
+  dashboard:
+    port: 3838
+    title: "Arizona ILI Surveillance Dashboard"
+
+  reporting:
+    bulletin_day: "Monday"
+    bulletin_time: "09:00"
+    recipient_list: "stakeholders@example.com"

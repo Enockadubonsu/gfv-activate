@@ -1,0 +1,37 @@
+# Data files
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.csv
+*.xlsx
+*.rds
+
+# Credentials
+.Renviron
+config_local.yml
+*.key
+
+# R files
+.Rhistory
+.RData
+.Rproj.user/
+renv/library/
+
+# Output files
+outputs/bulletins/*.pdf
+outputs/figures/*.png
+outputs/tables/*.csv
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.ipynb_checkpoints/
+
+# Keep directory structure
+!.gitkeep
